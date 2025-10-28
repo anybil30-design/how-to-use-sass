@@ -1,0 +1,167 @@
+div {
+  height: 50px;
+  margin-bottom: 10px;
+  background: pink;
+}
+
+div:nth-of-type(1) {
+  width: 100px;
+}
+
+div:nth-of-type(2) {
+  width: 200px;
+}
+
+div:nth-of-type(3) {
+  width: 300px;
+}
+
+div:nth-of-type(4) {
+  width: 400px;
+}
+
+div:nth-of-type(5) {
+  width: 500px;
+}
+
+.qna * {
+  margin: 0;
+  padding: 0;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+dt {
+  color: #006800;
+  background-color: #fff;
+}
+
+dd {
+  background-color: #ccc;
+}
+
+.qna {
+  width: 100%;
+}
+.qna .searchbox, .qna .qna_box {
+  width: 90%;
+  margin: 0 auto;
+  position: relative;
+}
+.qna .searchbox {
+  background-color: #ccc;
+  height: 80px;
+  text-align: center;
+}
+.qna .searchbox #search {
+  width: 300px;
+  height: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.qna .searchbox #search + label i {
+  transform: translate(135px, 25px);
+  background-color: #006800;
+  padding: 7px 5px;
+}
+.qna .qna_box {
+  border-top: 2px solid #000;
+}
+.qna .qna_box dd, .qna .qna_box dt {
+  padding: 10px 0px;
+  border-bottom: 1px solid #999999;
+  text-indent: 10px;
+}
+.qna .qna_box dt {
+  cursor: pointer;
+}
+.qna .qna_box dt i.fa-solid {
+  color: #333;
+  float: right;
+  transform: translate(-50px, 4px);
+  font-size: 20px;
+}
+.qna .qna_box dd {
+  display: none;
+}/*# sourceMappingURL=style4.css.map */

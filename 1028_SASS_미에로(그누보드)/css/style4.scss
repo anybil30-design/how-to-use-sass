@@ -1,0 +1,85 @@
+@charset "utf-8";
+
+// style.scss
+div{
+  height: 50px;
+  margin-bottom: 10px;
+  background: pink;
+}
+
+// 1부터 5까지 반복 실행
+// @for $i from 1 to 6{
+//   div:nth-of-type(#{$i}){
+//     width: 50px * $i;   //50씩 증가
+//     /*
+//       50*1=50
+//       50*2=100
+//       50*3=150
+//       50*4=200
+//       50*5=250
+//     */
+//   }
+// }
+
+@for $i from 1 through 5{
+  div:nth-of-type(#{$i}){
+    width: 100px * $i; //50씩 증가
+  }
+}
+
+.qna *{margin: 0;padding: 0;}
+
+// dt dd로 나누기
+@for $j from 1 through 10{
+  dt{
+    color: #006800;
+    background-color: #fff;
+  }
+  dd{
+    background-color: #ccc;
+  }
+}
+.qna{
+  width: 100%;
+  .searchbox,.qna_box{
+    width:90%;
+    margin: 0 auto;
+    position: relative;
+  }
+  .searchbox{
+    background-color: #ccc;
+    height: 80px;
+    text-align: center;
+    #search{
+      width: 300px;height: 30px;
+      position: absolute;
+      top:50%;left: 50%;
+      transform: translate(-50%,-50%);
+    }
+    #search + label i{
+      transform: translate(135px,25px);
+      background-color: #006800;
+      padding: 7px 5px;
+    }
+  }
+  .qna_box{
+    border-top: 2px solid #000;
+    dd,dt{
+      padding: 10px 0px;
+      border-bottom: 1px solid #999999;
+      text-indent: 10px;
+    }
+    dt{
+      cursor: pointer;
+      i.fa-solid{
+        color:#333;
+        float: right;
+        transform: translate(-50px,4px);
+        font-size: 20px;
+      }
+    }
+    dd{
+      display: none;
+    }
+  }
+}
